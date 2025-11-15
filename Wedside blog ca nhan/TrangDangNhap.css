@@ -1,0 +1,108 @@
+.NHQBLOG {
+  font-family: "Henny Penny";
+  color: white;
+  letter-spacing: 4px;
+  position: relative;
+  top: 40px;
+  text-shadow:
+    -1px -1px 0 #000000,  
+     1px -1px 0 #000000, 
+    -1px  1px 0 #000000,  
+     1px  1px 0 #000000;  
+}
+body
+{
+    height: 600px;
+    position: relative;
+    background-color:#1E1E1E ;
+}
+.khung
+{   
+    width: 500px;
+    height: 309px;
+    background: linear-gradient(to top, rgba(104, 104, 104, 0.26), rgba(206, 206, 206, 0.26));
+    border-width: 1px; 
+    border-style: solid;
+    border-color: rgba(255,255,255,80);
+    border-radius: 25px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+.TenTK
+{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: -40px;
+}
+.TenTK input
+{
+    width: 300px;
+    height: 26px;
+    border-radius: 20px;
+    background-color:rgba(50,50,50,20) ;
+    margin-bottom:15px ;
+    color: white;
+    padding-left: 35px;
+}
+.LogoTk img
+{
+    width: 22px;
+    position: absolute;
+    transform: translate(10px,3px);
+}
+
+.MK
+{
+    display: flex;
+    justify-content: center; 
+    position: relative;
+    bottom: -40px;
+}
+
+.MK input
+{
+    width: 300px;
+    height: 26px;
+    border-radius: 20px;
+    background-color:rgba(50,50,50,20);
+    margin-bottom:15px ;
+    color: white;
+    padding-left: 35px;
+}
+.LogoMk img
+{
+    width: 22px;
+    position: absolute;
+    transform: translate(10px,3px);
+}
+.DangNhap input
+{
+    width: 163px;
+    height: 33px;
+    background-color: #00FFD0;
+    border-radius: 20px;
+    position: relative;
+    bottom: -40px;
+}
+.DongCuoi
+{   
+    position: absolute;
+    display: flex;
+    align-items: center;
+    left: 25%;
+    bottom: 0px;
+    gap: 10px;
+}
+.DongCuoi p
+{
+    color: white;
+}
+.DongCuoi a
+{
+    text-decoration: none;
+    color: #00FFD0;
+}

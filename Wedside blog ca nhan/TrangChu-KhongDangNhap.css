@@ -1,0 +1,53 @@
+body
+{
+    background-color: #091020;
+}
+.NHQBLOG {
+  font-family: "Henny Penny";
+  font-size: 30px;
+  color: white;
+  letter-spacing: 4px;
+  top: 10px;
+  text-shadow:
+    -1px -1px 0 #000000,  
+     1px -1px 0 #000000, 
+    -1px  1px 0 #000000,  
+     1px  1px 0 #000000; 
+}
+
+.header
+{
+    display: flex;
+    align-items: center;
+    margin: 102px;
+    position: relative;
+    gap: 102px;
+    justify-content: space-between;
+}
+.menu
+{
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 60px;
+    font-size: 30px;
+}
+.Timkiem
+{
+    display: flex;
+    align-items: center;
+}
+.Thanhtimkiem input
+{
+    height: 50px;
+    border-radius: 20px;
+    padding-left: 60px;
+    font-size: 25px;
+}
+.Icontimkiem
+{
+    width: 22px;
+    position: absolute;
+    transform: translate(10px,3px);
+}
+.
